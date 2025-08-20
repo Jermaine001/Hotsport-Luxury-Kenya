@@ -1,0 +1,406 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar  Starts here*/
+.hlk-navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 4%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+/* Logo */
+.hlk-logo a {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-family: 'Playfair Display', serif; /* Luxury serif font */
+}
+
+/* Nav links */
+.hlk-navlinks {
+  display: flex;
+  gap: 2rem;
+}
+
+.hlk-navlinks a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.hlk-navlinks a:hover {
+  color: #b49c73; /* goldish luxury tone */
+}
+
+/* Right actions */
+.hlk-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 1.2rem;
+}
+
+.hlk-actions i {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.hlk-actions i:hover {
+  color: #b49c73;
+}
+
+/* Login button */
+.hlk-login-btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hlk-login-btn:hover {
+  background: #b49c73;
+  color: #fff;
+}
+/* Nav bar Ends Here*/
+
+
+/* Hero Section */
+.hlk-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hlk-hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hlk-hero-slide {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 1s ease;
+  opacity: 0;
+}
+
+.hlk-hero-slide.active {
+  left: 0;
+  opacity: 1;
+  z-index: 1;
+}
+
+.hlk-hero-content {
+  text-align: center;
+  color: #fff;
+  background: rgba(0,0,0,0.45);
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 700px;
+}
+
+.hlk-hero-content h1 {
+  font-size: 3rem;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0.5rem;
+}
+
+.hlk-hero-content h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+.hlk-hero-content p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #f1f1f1;
+}
+
+/* CTA Buttons */
+.hlk-hero-cta {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background: #b49c73;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #fff;
+  color: #111;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #fff;
+  color: #111;
+}
+
+/* Navigation arrows */
+.hlk-hero-prev,
+.hlk-hero-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-radius: 50%;
+}
+
+.hlk-hero-prev:hover,
+.hlk-hero-next:hover {
+  background: #b49c73;
+}
+
+.hlk-hero-prev {
+  left: 20px;
+}
+
+.hlk-hero-next {
+  right: 20px;
+}
+
+
+/*Product categories Cards start*/
+/* Section title */
+.hlk-section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 2rem;
+  color: #111;
+}
+
+/* Cards Grid */
+.hlk-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  padding: 0 4%;
+}
+
+/* Card */
+.hlk-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hlk-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Card image */
+.hlk-card-img {
+  position: relative;
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hlk-card-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #b49c73;
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Card body */
+.hlk-card-body {
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.hlk-card-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #111;
+  font-weight: 600;
+}
+
+.hlk-card-body p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* CTA button */
+.hlk-btn {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.hlk-btn:hover {
+  background: #b49c73;
+  color: #fff;
+}
+
+/*Product Catgories End*/
+
+/* Footer  starts here*/
+.hlk-footer {
+  background: #111;
+  color: #eee;
+  padding: 3rem 4% 1.5rem;
+  margin-top: 4rem;
+  font-size: 0.95rem;
+}
+
+.hlk-footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Logo/brand */
+.hlk-footer-logo {
+  width: 150px;
+  margin-bottom: 1rem;
+}
+
+.hlk-footer-brand p {
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 1.2rem;
+}
+
+/* Footer headings */
+.hlk-footer-col h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Lists */
+.hlk-footer-col ul {
+  list-style: none;
+}
+
+.hlk-footer-col ul li {
+  margin: 0.6rem 0;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hlk-footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.hlk-footer-col ul li a:hover {
+  color: #b49c73;
+}
+
+/* Socials */
+.hlk-footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.hlk-footer-socials a {
+  color: #ccc;
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+
+.hlk-footer-socials a:hover {
+  color: #b49c73;
+}
+
+/* Bottom */
+.hlk-footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.hlk-footer-bottom span {
+  color: #b49c73;
+  font-weight: 500;
+}
+/* Footer section Ends here*?
